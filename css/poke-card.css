@@ -1,0 +1,71 @@
+#cardContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+  padding: 16px;
+  width: 100%;  
+}
+
+.poke-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 16px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.poke-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.poke-card__sprite {
+  width: 96px;
+  height: 96px;
+}
+
+.poke-card__name {
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: capitalize;
+  margin: 8px 0 6px;
+  color: #333;
+}
+
+.poke-card__types {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.poke-card__badge {
+  font-size: 11px;
+  padding: 2px 10px;
+  border-radius: 99px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+/* Type colors */
+.poke-card__badge--fire     { background: #FAECE7; color: #993C1D; }
+.poke-card__badge--water    { background: #E6F1FB; color: #185FA5; }
+.poke-card__badge--grass    { background: #EAF3DE; color: #3B6D11; }
+.poke-card__badge--electric { background: #FAEEDA; color: #854F0B; }
+.poke-card__badge--poison   { background: #EEEDFE; color: #534AB7; }
+.poke-card__badge--psychic  { background: #FBEAF0; color: #993556; }
+.poke-card__badge--normal   { background: #F1EFE8; color: #5F5E5A; }
+.poke-card__badge--ghost    { background: #EEEDFE; color: #26215C; }
+.poke-card__badge--fairy    { background: #FBEAF0; color: #72243E; }
+.poke-card__badge--ice      { background: #E6F1FB; color: #0C447C; }
+.poke-card__badge--dragon   { background: #EEEDFE; color: #3C3489; }
+.poke-card__badge--dark     { background: #D3D1C7; color: #2C2C2A; }
+.poke-card__badge--fighting { background: #FAECE7; color: #712B13; }
+.poke-card__badge--rock     { background: #D3D1C7; color: #444441; }
+.poke-card__badge--ground   { background: #FAEEDA; color: #633806; }
+.poke-card__badge--bug      { background: #EAF3DE; color: #27500A; }
+.poke-card__badge--steel    { background: #D3D1C7; color: #5F5E5A; }
+.poke-card__badge--flying   { background: #E6F1FB; color: #185FA5; }

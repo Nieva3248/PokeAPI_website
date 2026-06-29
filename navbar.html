@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokemon Trivia</title>
+
+  <style>
+  nav {
+  height: 100%;
+  flex: 1;
+  display: grid;
+  grid-area: nav;
+  grid-template-columns: 0.5fr  1fr 1fr;
+  grid-template-areas: 'title search lists';
+  color: aliceblue;
+  background-color: rgb(44, 128, 255);
+  border-bottom: 1px solid black;
+  align-items: center;
+}
+
+nav img {
+  width: 150px;
+  grid-area: title;
+  padding-left: 5px;
+  z-index: 5;
+  object-fit: cover;
+  cursor: pointer;
+}
+nav input {
+  width: 75%;
+  height: 30px;
+  padding-left: 10px;
+  border: 2px solid black;
+  border-radius: 25px;
+  grid-area: search;
+}
+nav ul {
+  grid-area: lists;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Do 3 1fr columns */
+  grid-gap: 5px; /* Add some gap between the items */
+  grid-template-areas: "nav1 nav2 nav3"; /* Define the grid areas */
+  justify-content: space-around;
+  align-items: center;
+  color:rgb(57, 57, 57);
+  font-weight: bold;
+  text-decoration: none;
+  
+}
+nav ul li:hover {
+  text-decoration: underline;
+}
+  </style>
+</head>
+
+<body>
+    <nav>
+      <img alt="logo" id="logo" src="https://1000logos.net/wp-content/uploads/2017/05/Pokemon-Logo.png">
+
+        <input type="search"   placeholder="Search..." />
+
+        <ul>
+          <li><a href="index.html" style="grid-area: nav1">Home</a></li>
+          <li><a href="trivia.html" style="grid-area: nav2">Trivia</a></li>
+          <li><a href="about.html" style="grid-area: nav3">About</a></li>
+        </ul>
+    </nav>
+
+  <script type="module" src="js/nav.js"></script> 
+</body>
+</html>
